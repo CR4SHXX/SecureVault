@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="20.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.securevault.controller.HomeController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="20">
+        <Label fx:id="welcomeLabel" text="Connecté: User">
+            <font><Font size="16.0" /></font>
+        </Label>
+        <Button text="🚪 Déconnexion" onAction="#handleLogout" />
+    </HBox>
+
+    <VBox spacing="10" alignment="CENTER">
+        <Button text="🎲 Générer un Mot de Passe" onAction="#openGenerator" prefWidth="300" prefHeight="40"/>
+        <Button text="➕ Ajouter un Mot de Passe" onAction="#openAddPassword" prefWidth="300" prefHeight="40"/>
+        <Button text="📋 Liste des Mots de Passe" onAction="#goToList" prefWidth="300" prefHeight="40"/>
+        <Button text="📊 Dashboard / Analyse" onAction="#goToDashboard" prefWidth="300" prefHeight="40"/>
+        <Button text="⚙️ Paramètres Serveur" onAction="#goToServerSettings" prefWidth="300" prefHeight="40"/>
+    </VBox>
+</VBox>

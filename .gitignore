@@ -1,0 +1,10 @@
+# Ignore IntelliJ project files
+.idea/
+*.iml
+
+# Ignore Maven build folder (compiled classes)
+target/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
